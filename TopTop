@@ -1,0 +1,16 @@
+[
+  {
+    "id": "8705fe3966b8a6da",
+    "username": "mzagngy",
+    "password": "1234",
+    "expiresAt": "2029-12-31",
+    "allowOffline": true
+  },
+  {
+    "id": "android_device_id_2",
+    "username": "mzagngy",
+    "password": "1234",
+    "expiresAt": "2029-11-30",
+    "allowOffline": false
+  }
+]
